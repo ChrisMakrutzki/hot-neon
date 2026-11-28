@@ -1,0 +1,23 @@
+# Hot Neon Paper. Generated from palette/hot-neon-paper.json by build.mjs.
+palette = 0=#1a1a1a
+palette = 1=#ab1a40
+palette = 2=#066733
+palette = 3=#7b5100
+palette = 4=#1e4ccf
+palette = 5=#9c2284
+palette = 6=#06617b
+palette = 7=#6a6a70
+palette = 8=#555555
+palette = 9=#951238
+palette = 10=#055c2d
+palette = 11=#5f3f00
+palette = 12=#1638b0
+palette = 13=#851b70
+palette = 14=#055670
+palette = 15=#3f3f46
+background = #d6d6d6
+foreground = #2b2b2b
+cursor-color = #066733
+cursor-text = #f4f4f4
+selection-background = #b9c8ef
+selection-foreground = #2b2b2b

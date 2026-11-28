@@ -1,0 +1,459 @@
+{
+  "$extensions": {
+    "dev.hotneon": {
+      "name": "Hot Neon Soft",
+      "slug": "hot-neon-soft",
+      "variant": "Soft",
+      "appearance": "dark"
+    }
+  },
+  "$description": "A soft near-black (#131416) with neutral, slightly cool greys.",
+  "base": {
+    "$type": "color",
+    "$description": "Neutrals: backgrounds from deepest to most raised, borders, and the text greys.",
+    "bg": {
+      "$value": "#131416"
+    },
+    "sidebar": {
+      "$value": "#0e0f11"
+    },
+    "input": {
+      "$value": "#0f1012"
+    },
+    "line": {
+      "$value": "#191a1e"
+    },
+    "float": {
+      "$value": "#1a1b1f"
+    },
+    "raised": {
+      "$value": "#1b1c20"
+    },
+    "hover": {
+      "$value": "#222327"
+    },
+    "highlight": {
+      "$value": "#25262a"
+    },
+    "inlay": {
+      "$value": "#202125"
+    },
+    "border": {
+      "$value": "#303136"
+    },
+    "subtle": {
+      "$value": "#66676e"
+    },
+    "comment": {
+      "$value": "#83848c"
+    },
+    "muted": {
+      "$value": "#a9aab0"
+    },
+    "fg": {
+      "$value": "#f0f0f2"
+    },
+    "inverse": {
+      "$value": "#000000"
+    }
+  },
+  "accent": {
+    "$type": "color",
+    "$description": "The neon hues. On Paper the bright tones are the deeper ones, so they keep their contrast on a light background.",
+    "red": {
+      "$value": "#ff4d6d"
+    },
+    "red_bright": {
+      "$value": "#ff7d93"
+    },
+    "green": {
+      "$value": "#4dff88"
+    },
+    "green_bright": {
+      "$value": "#8dffb3"
+    },
+    "yellow": {
+      "$value": "#ffc93d"
+    },
+    "yellow_bright": {
+      "$value": "#ffdb7a"
+    },
+    "blue": {
+      "$value": "#2e69fc"
+    },
+    "blue_bright": {
+      "$value": "#6f9bff"
+    },
+    "magenta": {
+      "$value": "#ff5fd2"
+    },
+    "magenta_bright": {
+      "$value": "#ff93e2"
+    },
+    "cyan": {
+      "$value": "#3fd2ff"
+    },
+    "cyan_bright": {
+      "$value": "#80e2ff"
+    },
+    "purple": {
+      "$value": "#b07bff"
+    },
+    "orange": {
+      "$value": "#ff9a52"
+    },
+    "pink": {
+      "$value": "#ff80c8"
+    },
+    "rose": {
+      "$value": "#cf69b8"
+    }
+  },
+  "ansi": {
+    "$type": "color",
+    "$description": "The 16 terminal colours.",
+    "black": {
+      "$value": "#232429"
+    },
+    "red": {
+      "$value": "{accent.red}"
+    },
+    "green": {
+      "$value": "{accent.green}"
+    },
+    "yellow": {
+      "$value": "{accent.yellow}"
+    },
+    "blue": {
+      "$value": "{accent.blue}"
+    },
+    "magenta": {
+      "$value": "{accent.magenta}"
+    },
+    "cyan": {
+      "$value": "{accent.cyan}"
+    },
+    "white": {
+      "$value": "#d0d1d6"
+    },
+    "bright_black": {
+      "$value": "{base.comment}"
+    },
+    "bright_red": {
+      "$value": "{accent.red_bright}"
+    },
+    "bright_green": {
+      "$value": "{accent.green_bright}"
+    },
+    "bright_yellow": {
+      "$value": "{accent.yellow_bright}"
+    },
+    "bright_blue": {
+      "$value": "{accent.blue_bright}"
+    },
+    "bright_magenta": {
+      "$value": "{accent.magenta_bright}"
+    },
+    "bright_cyan": {
+      "$value": "{accent.cyan_bright}"
+    },
+    "bright_white": {
+      "$value": "#f8f9fb"
+    }
+  },
+  "terminal": {
+    "$type": "color",
+    "$description": "Terminal roles besides the 16 colours.",
+    "bg": {
+      "$value": "{base.bg}"
+    },
+    "fg": {
+      "$value": "{base.fg}"
+    },
+    "cursor": {
+      "$value": "{accent.green}"
+    },
+    "cursor_text": {
+      "$value": "{base.inverse}"
+    },
+    "selection": {
+      "$value": "{editor.selection}"
+    },
+    "selection_fg": {
+      "$value": "#ffffff"
+    },
+    "link": {
+      "$value": "{accent.blue_bright}"
+    },
+    "badge": {
+      "$value": "{accent.red}"
+    }
+  },
+  "syntax": {
+    "$type": "color",
+    "$description": "Code. The editors and Claude Code map their token types to these.",
+    "text": {
+      "$value": "{base.fg}"
+    },
+    "keyword": {
+      "$value": "{accent.magenta}"
+    },
+    "string": {
+      "$value": "{accent.green}"
+    },
+    "escape": {
+      "$value": "{accent.green_bright}"
+    },
+    "number": {
+      "$value": "{accent.yellow}"
+    },
+    "comment": {
+      "$value": "{base.comment}"
+    },
+    "doc": {
+      "$value": "{base.muted}"
+    },
+    "function": {
+      "$value": "{accent.cyan}"
+    },
+    "function_call": {
+      "$value": "{accent.cyan_bright}"
+    },
+    "type": {
+      "$value": "{accent.blue_bright}"
+    },
+    "constant": {
+      "$value": "{accent.red_bright}"
+    },
+    "field": {
+      "$value": "{accent.cyan_bright}"
+    },
+    "metadata": {
+      "$value": "{accent.yellow_bright}"
+    },
+    "parameter": {
+      "$value": "{accent.magenta_bright}"
+    },
+    "tag": {
+      "$value": "{accent.magenta}"
+    },
+    "attribute": {
+      "$value": "{accent.cyan}"
+    },
+    "link": {
+      "$value": "{accent.blue_bright}"
+    },
+    "unused": {
+      "$value": "{base.subtle}"
+    }
+  },
+  "editor": {
+    "$type": "color",
+    "$description": "Editor backgrounds for selection, references, search and braces.",
+    "cursor": {
+      "$value": "{accent.green}"
+    },
+    "selection": {
+      "$value": "#0f2252"
+    },
+    "ref_read": {
+      "$value": "#1a2748"
+    },
+    "ref_write": {
+      "$value": "#472440"
+    },
+    "search": {
+      "$value": "#554721"
+    },
+    "brace": {
+      "$value": "#1c2e5a"
+    },
+    "brace_bad": {
+      "$value": "#592531"
+    }
+  },
+  "diff": {
+    "$type": "color",
+    "$description": "Diff backgrounds: whole lines, changed words, and dimmed (unfocused) lines.",
+    "added": {
+      "$value": "#1f432d"
+    },
+    "removed": {
+      "$value": "#3d1e26"
+    },
+    "modified": {
+      "$value": "#192543"
+    },
+    "text": {
+      "$value": "#253a6b"
+    },
+    "conflict": {
+      "$value": "#42381e"
+    },
+    "added_word": {
+      "$value": "#296d41"
+    },
+    "removed_word": {
+      "$value": "#6d2a37"
+    },
+    "added_dim": {
+      "$value": "#182920"
+    },
+    "removed_dim": {
+      "$value": "#28191e"
+    }
+  },
+  "status": {
+    "$type": "color",
+    "$description": "File and line status in version control.",
+    "added": {
+      "$value": "{accent.green}"
+    },
+    "modified": {
+      "$value": "{accent.blue_bright}"
+    },
+    "deleted": {
+      "$value": "{accent.red}"
+    },
+    "ignored": {
+      "$value": "{accent.rose}"
+    }
+  },
+  "vcs": {
+    "$type": "color",
+    "$description": "Blame annotation backgrounds, newest first.",
+    "annotation_1": {
+      "$value": "#1b2a4f"
+    },
+    "annotation_2": {
+      "$value": "#19243e"
+    },
+    "annotation_3": {
+      "$value": "#161e32"
+    },
+    "annotation_4": {
+      "$value": "#151b29"
+    },
+    "annotation_5": {
+      "$value": "#141822"
+    }
+  },
+  "diagnostic": {
+    "$type": "color",
+    "$description": "Backgrounds behind inline diagnostics.",
+    "error": {
+      "$value": "#2a1519"
+    },
+    "warning": {
+      "$value": "#2a2415"
+    },
+    "info": {
+      "$value": "#141f33"
+    },
+    "hint": {
+      "$value": "#132a2f"
+    }
+  },
+  "ui": {
+    "$type": "color",
+    "$description": "App chrome: IntelliJ, VS Code, Claude Code, Obsidian.",
+    "frame": {
+      "$value": "#0f1012",
+      "$description": "Window frame around the content panels (title bar, toolbar, status bar, tool window stripes), darker than the content as in Rex."
+    },
+    "outline": {
+      "$value": "{base.highlight}",
+      "$description": "Fine outline around content panels on the frame, as Rex draws its panes."
+    },
+    "accent": {
+      "$value": "{accent.blue}"
+    },
+    "on_accent": {
+      "$value": "#ffffff"
+    },
+    "primary": {
+      "$value": "{accent.blue_bright}"
+    },
+    "primary_shimmer": {
+      "$value": "#a9c4ff"
+    },
+    "link": {
+      "$value": "{accent.blue_bright}"
+    },
+    "selection": {
+      "$value": "#213360"
+    },
+    "selection_inactive": {
+      "$value": "#1d1e23"
+    },
+    "selection_fg": {
+      "$value": "#ffffff"
+    },
+    "success": {
+      "$value": "{accent.green}"
+    },
+    "error": {
+      "$value": "{accent.red}"
+    },
+    "warning": {
+      "$value": "{accent.yellow}"
+    },
+    "warning_shimmer": {
+      "$value": "{accent.yellow_bright}"
+    },
+    "info": {
+      "$value": "{accent.cyan}"
+    },
+    "special": {
+      "$value": "{accent.magenta}"
+    },
+    "special_soft": {
+      "$value": "{accent.magenta_bright}"
+    },
+    "special_shimmer": {
+      "$value": "{accent.magenta_bright}"
+    },
+    "shell": {
+      "$value": "{accent.red_bright}"
+    },
+    "search_match": {
+      "$value": "{accent.yellow}"
+    },
+    "prompt_border": {
+      "$value": "{base.subtle}"
+    },
+    "border_shimmer": {
+      "$value": "{base.muted}"
+    },
+    "muted_shimmer": {
+      "$value": "{ansi.white}"
+    },
+    "meter_empty": {
+      "$value": "{base.highlight}"
+    },
+    "tint_red": {
+      "$value": "#26191d"
+    },
+    "tint_magenta": {
+      "$value": "#261a25"
+    },
+    "file_green": {
+      "$value": "#1b3526"
+    },
+    "file_red": {
+      "$value": "#341c22"
+    },
+    "file_rose": {
+      "$value": "#22161f"
+    },
+    "file_yellow": {
+      "$value": "#2a2619"
+    },
+    "file_blue": {
+      "$value": "#17223c"
+    },
+    "transparent": {
+      "$value": "#00000000"
+    }
+  }
+}

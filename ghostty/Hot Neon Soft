@@ -1,0 +1,23 @@
+# Hot Neon Soft. Generated from palette/hot-neon-soft.json by build.mjs.
+palette = 0=#232429
+palette = 1=#ff4d6d
+palette = 2=#4dff88
+palette = 3=#ffc93d
+palette = 4=#2e69fc
+palette = 5=#ff5fd2
+palette = 6=#3fd2ff
+palette = 7=#d0d1d6
+palette = 8=#83848c
+palette = 9=#ff7d93
+palette = 10=#8dffb3
+palette = 11=#ffdb7a
+palette = 12=#6f9bff
+palette = 13=#ff93e2
+palette = 14=#80e2ff
+palette = 15=#f8f9fb
+background = #131416
+foreground = #f0f0f2
+cursor-color = #4dff88
+cursor-text = #000000
+selection-background = #0f2252
+selection-foreground = #ffffff

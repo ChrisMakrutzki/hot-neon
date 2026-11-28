@@ -1,0 +1,16 @@
+{
+  "name": "hot-neon",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Hot Neon colour themes, generated from one palette per variant.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node build.mjs --check",
+    "contrast": "node build.mjs contrast"
+  }
+}

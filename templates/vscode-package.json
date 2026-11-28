@@ -1,0 +1,22 @@
+{
+  "name": "hot-neon",
+  "displayName": "Hot Neon",
+  "description": "Warm neon accents on true black, soft near-black or light paper, with WCAG AA contrast for code.",
+  "version": "{{version}}",
+  "publisher": "chrismakrutzki",
+  "author": { "name": "Christian Makrutzki" },
+  "homepage": "https://github.com/ChrisMakrutzki/hot-neon#readme",
+  "bugs": { "url": "https://github.com/ChrisMakrutzki/hot-neon/issues" },
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/ChrisMakrutzki/hot-neon" },
+  "engines": { "vscode": "^1.80.0" },
+  "categories": ["Themes"],
+  "keywords": ["theme", "dark", "light", "neon", "contrast"],
+  "contributes": {
+    "themes": [
+      { "label": "Hot Neon", "uiTheme": "vs-dark", "path": "./themes/hot-neon-color-theme.json" },
+      { "label": "Hot Neon Soft", "uiTheme": "vs-dark", "path": "./themes/hot-neon-soft-color-theme.json" },
+      { "label": "Hot Neon Paper", "uiTheme": "vs", "path": "./themes/hot-neon-paper-color-theme.json" }
+    ]
+  }
+}

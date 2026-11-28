@@ -1,0 +1,104 @@
+/* {{meta.name}} */
+--color-red: {{accent.red}};
+--color-orange: {{accent.orange}};
+--color-yellow: {{accent.yellow}};
+--color-green: {{accent.green}};
+--color-cyan: {{accent.cyan}};
+--color-blue: {{accent.blue_bright}};
+--color-purple: {{accent.purple}};
+--color-pink: {{accent.magenta}};
+--color-red-rgb: {{accent.red|rgb}};
+--color-orange-rgb: {{accent.orange|rgb}};
+--color-yellow-rgb: {{accent.yellow|rgb}};
+--color-green-rgb: {{accent.green|rgb}};
+--color-cyan-rgb: {{accent.cyan|rgb}};
+--color-blue-rgb: {{accent.blue_bright|rgb}};
+--color-purple-rgb: {{accent.purple|rgb}};
+--color-pink-rgb: {{accent.magenta|rgb}};
+
+/* Greys, from the note background (00) to the text (100). 20 is the frame: sidebars, ribbon, tab bar, title and status bar. */
+--color-base-00: {{base.bg}};
+--color-base-05: {{base.line}};
+--color-base-10: {{base.float}};
+--color-base-20: {{ui.frame}};
+--color-base-25: {{base.input}};
+--color-base-30: {{base.border}};
+--color-base-35: color-mix(in srgb, {{base.border}}, {{base.subtle}});
+--color-base-40: {{base.subtle}};
+--color-base-50: {{base.comment}};
+--color-base-60: color-mix(in srgb, {{base.comment}}, {{base.muted}});
+--color-base-70: {{base.muted}};
+--color-base-100: {{base.fg}};
+
+--accent-h: {{ui.accent|h}};
+--accent-s: {{ui.accent|s}};
+--accent-l: {{ui.accent|l}};
+--interactive-accent: {{ui.accent}};
+--interactive-accent-hover: {{ui.primary}};
+--text-accent: {{ui.link}};
+--text-accent-hover: {{ui.primary_shimmer}};
+--text-on-accent: {{ui.on_accent}};
+
+--text-normal: {{base.fg}};
+--text-muted: {{base.muted}};
+--text-faint: {{base.comment}};
+--text-error: {{ui.error}};
+--text-warning: {{ui.warning}};
+--text-success: {{ui.success}};
+--text-selection: {{editor.selection}};
+--text-highlight-bg: {{editor.search}};
+--caret-color: {{editor.cursor}};
+
+--background-primary: {{base.bg}};
+--background-primary-alt: {{base.float}};
+--background-secondary: {{ui.frame}};
+--background-secondary-alt: {{base.raised}};
+--background-modifier-hover: {{base.hover}};
+--background-modifier-border: {{base.border}};
+--background-modifier-form-field: {{base.input}};
+--background-modifier-error: {{ui.error}};
+--background-modifier-success: {{ui.success}};
+--interactive-normal: {{base.highlight}};
+--interactive-hover: {{base.hover}};
+--nav-item-background-active: {{base.highlight}};
+--nav-item-color-active: {{base.fg}};
+--nav-item-background-selected: {{ui.selection}};
+--nav-item-color-selected: {{ui.selection_fg}};
+
+/* Dividers stay faint: the frame colour already separates sidebars from notes. */
+--divider-color: {{base.line}};
+--tab-outline-color: transparent;
+--status-bar-border-color: transparent;
+--titlebar-border-color: transparent;
+
+--link-color: {{syntax.link}};
+--link-external-color: {{syntax.link}};
+--link-unresolved-color: {{syntax.link}};
+--tag-color: {{syntax.keyword}};
+--tag-color-hover: {{syntax.parameter}};
+--tag-background: color-mix(in srgb, {{syntax.keyword}} 12%, transparent);
+--tag-background-hover: color-mix(in srgb, {{syntax.keyword}} 20%, transparent);
+--list-marker-color: {{base.comment}};
+--blockquote-border-color: {{syntax.type}};
+--hr-color: {{base.border}};
+
+/* Code, as in the IntelliJ, VS Code and Neovim themes */
+--code-background: {{base.float}};
+--code-normal: {{syntax.text}};
+--code-comment: {{syntax.comment}};
+--code-function: {{syntax.function}};
+--code-important: {{syntax.constant}};
+--code-keyword: {{syntax.keyword}};
+--code-operator: {{syntax.text}};
+--code-property: {{syntax.field}};
+--code-punctuation: {{syntax.text}};
+--code-string: {{syntax.string}};
+--code-tag: {{syntax.tag}};
+--code-value: {{syntax.number}};
+
+--graph-node: {{base.muted}};
+--graph-node-unresolved: {{base.subtle}};
+--graph-node-focused: {{ui.primary}};
+--graph-node-tag: {{syntax.keyword}};
+--graph-node-attachment: {{syntax.metadata}};
+--graph-line: {{base.border}};

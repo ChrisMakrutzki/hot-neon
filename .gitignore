@@ -1,0 +1,5 @@
+*.jar
+updatePlugins.xml
+*.vsix
+node_modules/
+.DS_Store

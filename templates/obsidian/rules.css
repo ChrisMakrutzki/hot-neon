@@ -1,0 +1,12 @@
+/* Shared rules, the same in both modes. */
+
+/* Heading markers (#) and inline formatting stay faint, so headings read as text, not markup. */
+.cm-formatting-header {
+  color: var(--text-faint);
+}
+
+/* Code blocks: highlighted with the same token colours as the editors. */
+.markdown-rendered pre,
+.markdown-source-view.mod-cm6 .HyperMD-codeblock {
+  background-color: var(--code-background);
+}

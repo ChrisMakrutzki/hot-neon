@@ -1,0 +1,7 @@
+{
+  "name": "Hot Neon",
+  "version": "{{version}}",
+  "minAppVersion": "1.5.0",
+  "author": "Christian Makrutzki",
+  "authorUrl": "https://github.com/ChrisMakrutzki"
+}
