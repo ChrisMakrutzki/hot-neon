@@ -36,7 +36,7 @@ Warm neon colours for code: hot red, pure green, gold and hot magenta, with coba
 | iTerm2 | `iterm2/` | all three |
 | Ghostty | `ghostty/` | all three |
 | [Rex](https://www.superlogical.com) | `iterm2/` (imported) | all three |
-| Obsidian | `theme.css`, `manifest.json` | Soft (dark mode), Paper (light mode), Hot Neon (dark mode, with Style Settings) |
+| Obsidian | `theme.css`, `manifest.json` | all three (one theme: Soft dark, Paper light, Hot Neon via Style Settings) |
 
 ## Install
 
