@@ -21,8 +21,9 @@ Warm neon colours for code: hot red, pure green, gold and hot magenta, with coba
 | VS Code | ![Hot Neon in VS Code](screenshots/vscode-hot-neon.png) | ![Hot Neon Soft in VS Code](screenshots/vscode-hot-neon-soft.png) | ![Hot Neon Paper in VS Code](screenshots/vscode-hot-neon-paper.png) |
 | JetBrains IDEs | ![Hot Neon in JetBrains IDEs](screenshots/intellij-hot-neon.png) | ![Hot Neon Soft in JetBrains IDEs](screenshots/intellij-hot-neon-soft.png) | ![Hot Neon Paper in JetBrains IDEs](screenshots/intellij-hot-neon-paper.png) |
 | Neovim | ![Hot Neon in Neovim](screenshots/nvim-hot-neon.png) | ![Hot Neon Soft in Neovim](screenshots/nvim-hot-neon-soft.png) | ![Hot Neon Paper in Neovim](screenshots/nvim-hot-neon-paper.png) |
+| Rex | ![Hot Neon in Rex](screenshots/rex-hot-neon.png) | ![Hot Neon Soft in Rex](screenshots/rex-hot-neon-soft.png) | ![Hot Neon Paper in Rex](screenshots/rex-hot-neon-paper.png) |
 | Claude Code | ![Hot Neon in Claude Code](screenshots/claude-hot-neon.png) | ![Hot Neon Soft in Claude Code](screenshots/claude-hot-neon-soft.png) | ![Hot Neon Paper in Claude Code](screenshots/claude-hot-neon-paper.png) |
-| Obsidian | Not ported: Obsidian's dark mode uses Soft. | ![Hot Neon Soft in Obsidian](screenshots/obsidian-hot-neon-soft.png) | ![Hot Neon Paper in Obsidian](screenshots/obsidian-hot-neon-paper.png) |
+| Obsidian | ![Hot Neon in Obsidian](screenshots/obsidian-hot-neon.png) | ![Hot Neon Soft in Obsidian](screenshots/obsidian-hot-neon-soft.png) | ![Hot Neon Paper in Obsidian](screenshots/obsidian-hot-neon-paper.png) |
 
 ## Ports
 
@@ -35,7 +36,7 @@ Warm neon colours for code: hot red, pure green, gold and hot magenta, with coba
 | iTerm2 | `iterm2/` | all three |
 | Ghostty | `ghostty/` | all three |
 | [Rex](https://www.superlogical.com) | `iterm2/` (imported) | all three |
-| Obsidian | `theme.css`, `manifest.json` | Soft (dark mode), Paper (light mode) |
+| Obsidian | `theme.css`, `manifest.json` | Soft (dark mode), Paper (light mode), Hot Neon (dark mode, with Style Settings) |
 
 ## Install
 
@@ -112,7 +113,7 @@ rex -C <client> do client.theme.import path="$PWD/iterm2/Hot Neon Soft.itermcolo
 
 ### Obsidian
 
-Copy `theme.css` and `manifest.json` into `<vault>/.obsidian/themes/Hot Neon/`, then pick Hot Neon under Settings → Appearance → Themes. The dark base colour scheme shows Soft, the light one Paper.
+Copy `theme.css` and `manifest.json` into `<vault>/.obsidian/themes/Hot Neon/`, then pick Hot Neon under Settings → Appearance → Themes. The dark base colour scheme shows Soft, the light one Paper. With the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) plugin, Hot Neon → True black switches dark mode to the true-black variant.
 
 ## Contrast
 
