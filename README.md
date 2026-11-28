@@ -2,7 +2,7 @@
 
 Warm neon colours for code: hot red, pure green, gold and hot magenta, with cobalt blue as the accent. There are three variants, each defined in one palette file, and every port is generated from those files.
 
-![Hot Neon, Hot Neon Soft and Hot Neon Paper in one VS Code window](screenshots/hero.png)
+![Hot Neon in Rex: Neovim and a shell](screenshots/rex-hot-neon.png)
 
 | Variant | Background | |
 |---|---|---|
@@ -151,7 +151,7 @@ node build.mjs --check   # fail if a port is out of date or a text colour misses
 node build.mjs contrast  # print the contrast table
 ```
 
-The version in `package.json` goes into the IntelliJ plugin, the VS Code extension and the Obsidian manifest. CI runs `--check` on every push, so the generated files can't drift from the palette. The first image of this README is the three VS Code screenshots cut into strips by `scripts/hero.mjs` (`npm run hero`).
+The version in `package.json` goes into the IntelliJ plugin, the VS Code extension and the Obsidian manifest. CI runs `--check` on every push, so the generated files can't drift from the palette.
 
 ## Licence
 
