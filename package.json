@@ -11,6 +11,7 @@
   "scripts": {
     "build": "node build.mjs",
     "check": "node build.mjs --check",
-    "contrast": "node build.mjs contrast"
+    "contrast": "node build.mjs contrast",
+    "hero": "node scripts/hero.mjs"
   }
 }
