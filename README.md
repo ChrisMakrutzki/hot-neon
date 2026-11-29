@@ -15,15 +15,15 @@ Warm neon colours for code: hot red, pure green, gold and hot magenta, with coba
 
 | Variant | Background | |
 |---|---|---|
-| 🖤 Hot Neon | `#000000` | True black with warm greys. |
-| 🌑 Hot Neon Soft | `#131416` | A near-black with neutral, slightly cool greys. |
-| 📃 Hot Neon Paper | `#d6d6d6` | Light grey paper with deep accents. |
+| Hot Neon | `#000000` | True black with warm greys. |
+| Hot Neon Soft | `#131416` | A near-black with neutral, slightly cool greys. |
+| Hot Neon Paper | `#d6d6d6` | Light grey paper with deep accents. |
 
 ![Hot Neon palette](docs/hot-neon.svg)
 ![Hot Neon Soft palette](docs/hot-neon-soft.svg)
 ![Hot Neon Paper palette](docs/hot-neon-paper.svg)
 
-## 📸 Screenshots
+## Screenshots
 
 | | Hot Neon | Soft | Paper |
 |---|---|---|---|
@@ -34,7 +34,7 @@ Warm neon colours for code: hot red, pure green, gold and hot magenta, with coba
 | Claude Code | ![Hot Neon in Claude Code](screenshots/claude-hot-neon.png) | ![Hot Neon Soft in Claude Code](screenshots/claude-hot-neon-soft.png) | ![Hot Neon Paper in Claude Code](screenshots/claude-hot-neon-paper.png) |
 | Obsidian | ![Hot Neon in Obsidian](screenshots/obsidian-hot-neon.png) | ![Hot Neon Soft in Obsidian](screenshots/obsidian-hot-neon-soft.png) | ![Hot Neon Paper in Obsidian](screenshots/obsidian-hot-neon-paper.png) |
 
-## 🔌 Ports
+## Ports
 
 | Tool | Files | Variants |
 |---|---|---|
@@ -47,7 +47,7 @@ Warm neon colours for code: hot red, pure green, gold and hot magenta, with coba
 | [Rex](https://www.superlogical.com) | `iterm2/` (imported) | all three |
 | Obsidian | `theme.css`, `manifest.json` | all three (one theme: Soft dark, Paper light, Hot Neon via Style Settings) |
 
-## 📦 Install
+## Install
 
 ### JetBrains IDEs
 
@@ -124,7 +124,7 @@ rex -C <client> do client.theme.import path="$PWD/iterm2/Hot Neon Soft.itermcolo
 
 Copy `theme.css` and `manifest.json` into `<vault>/.obsidian/themes/Hot Neon/`, then pick Hot Neon under Settings → Appearance → Themes. The dark base colour scheme shows Soft, the light one Paper. With the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) plugin, Hot Neon → True black switches dark mode to the true-black variant.
 
-## 👓 Contrast
+## Contrast
 
 Every text and syntax colour reaches at least 4.5:1 (WCAG AA) against the background, the cursor line and popups, in all three variants. The build fails if one drops below.
 
@@ -153,7 +153,7 @@ Every text and syntax colour reaches at least 4.5:1 (WCAG AA) against the backgr
 
 </details>
 
-## 🛠️ How it's built
+## How it's built
 
 Each variant is one file in `palette/`, in the [W3C design tokens format](https://www.designtokens.org/tr/drafts/format/), with two layers. The primitives are `base` (backgrounds, borders, greys and text), `accent` (the hues and their bright versions) and `ansi` (the 16 terminal colours). The roles are `syntax`, `editor`, `diff`, `status`, `vcs`, `diagnostic`, `terminal` and `ui`. Text roles point at a primitive, for example `"keyword": { "$value": "{accent.magenta}" }`, and can point at a different one per variant: types use the bright blue on the dark variants and the deeper blue on Paper. Tinted backgrounds, such as selections, diff lines and search matches, have their own values.
 
@@ -167,6 +167,6 @@ node build.mjs contrast  # print the contrast table
 
 The version in `package.json` goes into the IntelliJ plugin, the VS Code extension and the Obsidian manifest. CI runs `--check` on every push, so the generated files can't drift from the palette.
 
-## 📄 Licence
+## Licence
 
 [MIT](LICENSE)
