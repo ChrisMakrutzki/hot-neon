@@ -1,6 +1,15 @@
-# Hot Neon
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icon-dark.svg">
+    <img src="assets/icon-light.svg" alt="Hot Neon's icon, a neon tube bent into an N" height="48" align="absmiddle">
+  </picture>
+  Hot Neon
+</h1>
 
 Warm neon colours for code: hot red, pure green, gold and hot magenta, with cobalt blue as the accent. There are three variants, each defined in one palette file, and every port is generated from those files.
+
+[![check](https://github.com/ChrisMakrutzki/hot-neon/actions/workflows/check.yml/badge.svg)](https://github.com/ChrisMakrutzki/hot-neon/actions/workflows/check.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 ![Hot Neon in Rex: Neovim and a shell](screenshots/rex-hot-neon.png)
 
