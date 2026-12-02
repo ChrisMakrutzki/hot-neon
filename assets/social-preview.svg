@@ -19,8 +19,8 @@
   </g>
   <g font-family="JetBrains Mono, JetBrainsMono Nerd Font Mono, Menlo, monospace">
     <text x="450" y="270" font-size="120" font-weight="700" fill="#f2eef0">Hot Neon</text>
-    <text x="456" y="340" font-size="28" fill="#aca6b0">Warm neon colour themes for JetBrains,</text>
-    <text x="456" y="380" font-size="28" fill="#aca6b0">VS Code, Neovim, terminals and Obsidian.</text>
+    <text x="456" y="340" font-size="26" fill="#aca6b0">Warm neon colour themes for JetBrains, VS Code,</text>
+    <text x="456" y="380" font-size="26" fill="#aca6b0">Neovim, Claude Code, terminals and Obsidian.</text>
     <text x="456" y="500" font-size="24" fill="#827b86">github.com/ChrisMakrutzki/hot-neon</text>
   </g>
   <g transform="translate(470 432)">
