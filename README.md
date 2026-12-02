@@ -6,18 +6,20 @@
   Hot Neon
 </h1>
 
-Warm neon colours for code: hot red, pure green, gold and hot magenta, with cobalt blue as the accent. There are three variants, each defined in one palette file, and every port is generated from those files.
+Warm neon colours for code: red, green, gold and magenta, with cobalt blue as the accent.
+
+I spend the day in an editor, a terminal, Claude Code and my notes, and I wanted them all in the same colours. Most themes cover one or two of those tools, and their light version often feels like a different theme. Hot Neon covers eight tools in three variants, and a colour I change in one place changes in every tool.
 
 [![check](https://github.com/ChrisMakrutzki/hot-neon/actions/workflows/check.yml/badge.svg)](https://github.com/ChrisMakrutzki/hot-neon/actions/workflows/check.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 ![Hot Neon in Rex: Neovim and a shell](screenshots/rex-hot-neon.png)
 
-| Variant | Background | |
+| Variant | Background | When to use it |
 |---|---|---|
-| Hot Neon | `#000000` | True black with warm greys. |
-| Hot Neon Soft | `#131416` | A near-black with neutral, slightly cool greys. |
-| Hot Neon Paper | `#d6d6d6` | Light grey paper with deep accents. |
+| Hot Neon | `#000000` | For the most contrast: true black with warm greys. |
+| Hot Neon Soft | `#131416` | For long sessions, where pure black next to bright colours gets tiring: a near-black with slightly cool greys. |
+| Hot Neon Paper | `#d6d6d6` | The light variant: grey paper with deeper versions of the same hues, so they stay readable. |
 
 ![Hot Neon palette](docs/hot-neon.svg)
 ![Hot Neon Soft palette](docs/hot-neon-soft.svg)
@@ -45,11 +47,20 @@ Warm neon colours for code: hot red, pure green, gold and hot magenta, with coba
 | iTerm2 | `iterm2/` | all three |
 | Ghostty | `ghostty/` | all three |
 | [Rex](https://www.superlogical.com) | `iterm2/` (imported) | all three |
-| Obsidian | `theme.css`, `manifest.json` | all three (one theme: Soft dark, Paper light, Hot Neon via Style Settings) |
+| Obsidian | `theme.css`, `manifest.json` | all three |
 
 ## Install
 
+Except for Neovim, the steps below run in a clone of this repository:
+
+```sh
+git clone https://github.com/ChrisMakrutzki/hot-neon.git
+cd hot-neon
+```
+
 ### JetBrains IDEs
+
+Build the plugin:
 
 ```sh
 intellij/build.sh
@@ -155,7 +166,12 @@ Every text and syntax colour reaches at least 4.5:1 (WCAG AA) against the backgr
 
 ## How it's built
 
-Each variant is one file in `palette/`, in the [W3C design tokens format](https://www.designtokens.org/tr/drafts/format/), with two layers. The primitives are `base` (backgrounds, borders, greys and text), `accent` (the hues and their bright versions) and `ansi` (the 16 terminal colours). The roles are `syntax`, `editor`, `diff`, `status`, `vcs`, `diagnostic`, `terminal` and `ui`. Text roles point at a primitive, for example `"keyword": { "$value": "{accent.magenta}" }`, and can point at a different one per variant: types use the bright blue on the dark variants and the deeper blue on Paper. Tinted backgrounds, such as selections, diff lines and search matches, have their own values.
+Each variant is one file in `palette/`, in the [W3C design tokens format](https://www.designtokens.org/tr/drafts/format/), and every port is generated from those files. A palette has two layers:
+
+- Primitives: `base` (backgrounds, borders, greys and text), `accent` (the hues and their bright versions) and `ansi` (the 16 terminal colours).
+- Roles: `syntax`, `editor`, `diff`, `status`, `vcs`, `diagnostic`, `terminal` and `ui`.
+
+Text roles point at a primitive, for example `"keyword": { "$value": "{accent.magenta}" }`, and can point at a different one per variant: types use the bright blue on the dark variants and the deeper blue on Paper. Tinted backgrounds, such as selections, diff lines and search matches, have their own values.
 
 The templates in `templates/` refer to roles instead of colours. `build.mjs`, a Node script without dependencies (Node 20 or later), fills them in, and writes formats like iTerm2's property lists directly:
 
@@ -167,6 +183,6 @@ node build.mjs contrast  # print the contrast table
 
 The version in `package.json` goes into the IntelliJ plugin, the VS Code extension and the Obsidian manifest. CI runs `--check` on every push, so the generated files can't drift from the palette.
 
-## Licence
+## License
 
 [MIT](LICENSE)
