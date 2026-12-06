@@ -1,7 +1,7 @@
 {
   "name": "hot-neon",
   "displayName": "Hot Neon",
-  "description": "Warm neon accents on true black, soft near-black or light paper, with WCAG AA contrast for code.",
+  "description": "Warm neon accents on true black, soft near-black or near-white, with WCAG AA contrast for code.",
   "version": "2.0.0",
   "publisher": "chrismakrutzki",
   "author": { "name": "Christian Makrutzki" },
@@ -16,7 +16,7 @@
     "themes": [
       { "label": "Hot Neon", "uiTheme": "vs-dark", "path": "./themes/hot-neon-color-theme.json" },
       { "label": "Hot Neon Soft", "uiTheme": "vs-dark", "path": "./themes/hot-neon-soft-color-theme.json" },
-      { "label": "Hot Neon Paper", "uiTheme": "vs", "path": "./themes/hot-neon-paper-color-theme.json" }
+      { "label": "Hot Neon Light", "uiTheme": "vs", "path": "./themes/hot-neon-light-color-theme.json" }
     ]
   }
 }

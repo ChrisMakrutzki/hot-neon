@@ -59,7 +59,7 @@
   },
   "accent": {
     "$type": "color",
-    "$description": "The neon hues. On Paper the bright tones are the deeper ones, so they keep their contrast on a light background.",
+    "$description": "The neon hues. On Light the bright tones are the deeper ones, so they keep their contrast on a light background.",
     "red": {
       "$value": "#ff4d6d"
     },

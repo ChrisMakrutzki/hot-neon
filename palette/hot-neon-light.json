@@ -1,119 +1,119 @@
 {
   "$extensions": {
     "dev.hotneon": {
-      "name": "Hot Neon Paper",
-      "slug": "hot-neon-paper",
-      "variant": "Paper",
+      "name": "Hot Neon Light",
+      "slug": "hot-neon-light",
+      "variant": "Light",
       "appearance": "light"
     }
   },
-  "$description": "Light grey paper with deep accents.",
+  "$description": "A near-white (#f7f7f9) with the cool greys of Soft and deeper tones of the same neon hues.",
   "base": {
     "$type": "color",
     "$description": "Neutrals: backgrounds from deepest to most raised, borders, and the text greys.",
     "bg": {
-      "$value": "#d6d6d6"
+      "$value": "#f7f7f9"
     },
     "sidebar": {
-      "$value": "#cfcfcf"
+      "$value": "#efeff2"
     },
     "input": {
-      "$value": "#e2e2e2"
+      "$value": "#ffffff"
     },
     "line": {
-      "$value": "#d0d0d0"
+      "$value": "#efeff2"
     },
     "float": {
-      "$value": "#dedede"
+      "$value": "#ffffff"
     },
     "raised": {
-      "$value": "#cbcbcb"
+      "$value": "#ebebef"
     },
     "hover": {
-      "$value": "#cbcbcb"
+      "$value": "#e5e5ea"
     },
     "highlight": {
-      "$value": "#c2c2c2"
+      "$value": "#dedfe5"
     },
     "inlay": {
-      "$value": "#cccccc"
+      "$value": "#ebebef"
     },
     "border": {
-      "$value": "#b0b0b0"
+      "$value": "#d4d5dc"
     },
     "subtle": {
-      "$value": "#8a8a8a"
+      "$value": "#9c9da5"
     },
     "comment": {
-      "$value": "#57575d"
+      "$value": "#66676f"
     },
     "muted": {
-      "$value": "#4a4a4a"
+      "$value": "#4b4c53"
     },
     "fg": {
-      "$value": "#2b2b2b"
+      "$value": "#1b1c20"
     },
     "inverse": {
-      "$value": "#f4f4f4"
+      "$value": "#ffffff"
     }
   },
   "accent": {
     "$type": "color",
-    "$description": "The neon hues. On Paper the bright tones are the deeper ones, so they keep their contrast on a light background.",
+    "$description": "The neon hues. On Light the bright tones are the deeper ones, so they keep their contrast on a light background.",
     "red": {
-      "$value": "#ab1a40"
+      "$value": "#d2164a"
     },
     "red_bright": {
-      "$value": "#951238"
+      "$value": "#b5043c"
     },
     "green": {
-      "$value": "#066733"
+      "$value": "#057c38"
     },
     "green_bright": {
-      "$value": "#055c2d"
+      "$value": "#03682e"
     },
     "yellow": {
-      "$value": "#7b5100"
+      "$value": "#876606"
     },
     "yellow_bright": {
-      "$value": "#5f3f00"
+      "$value": "#725604"
     },
     "blue": {
-      "$value": "#1e4ccf"
+      "$value": "#255ef1"
     },
     "blue_bright": {
-      "$value": "#1638b0"
+      "$value": "#154adc"
     },
     "magenta": {
-      "$value": "#9c2284"
+      "$value": "#c31c9c"
     },
     "magenta_bright": {
-      "$value": "#851b70"
+      "$value": "#a90286"
     },
     "cyan": {
-      "$value": "#06617b"
+      "$value": "#027592"
     },
     "cyan_bright": {
-      "$value": "#055670"
+      "$value": "#05627b"
     },
     "purple": {
-      "$value": "#6b33c9"
+      "$value": "#844dcd"
     },
     "orange": {
-      "$value": "#a3460a"
+      "$value": "#a95402"
     },
     "pink": {
-      "$value": "#a3246f"
+      "$value": "#b53c86"
     },
     "rose": {
-      "$value": "#8f3479"
+      "$value": "#a84694"
     }
   },
   "ansi": {
     "$type": "color",
     "$description": "The 16 terminal colours.",
     "black": {
-      "$value": "#1a1a1a"
+      "$value": "#1b1c20"
     },
     "red": {
       "$value": "{accent.red}"
@@ -134,10 +134,10 @@
       "$value": "{accent.cyan}"
     },
     "white": {
-      "$value": "#6a6a70"
+      "$value": "#66676f"
     },
     "bright_black": {
-      "$value": "#555555"
+      "$value": "#55565e"
     },
     "bright_red": {
       "$value": "{accent.red_bright}"
@@ -158,7 +158,7 @@
       "$value": "{accent.cyan_bright}"
     },
     "bright_white": {
-      "$value": "#3f3f46"
+      "$value": "#3b3c43"
     }
   },
   "terminal": {
@@ -220,16 +220,16 @@
       "$value": "{accent.cyan_bright}"
     },
     "type": {
-      "$value": "{accent.blue}"
+      "$value": "{accent.blue_bright}"
     },
     "constant": {
-      "$value": "{accent.red}"
+      "$value": "{accent.red_bright}"
     },
     "field": {
-      "$value": "{accent.cyan}"
+      "$value": "{accent.cyan_bright}"
     },
     "metadata": {
-      "$value": "{accent.yellow}"
+      "$value": "{accent.yellow_bright}"
     },
     "parameter": {
       "$value": "{accent.magenta_bright}"
@@ -254,53 +254,53 @@
       "$value": "{accent.green}"
     },
     "selection": {
-      "$value": "#b9c8ef"
+      "$value": "#b6c9fa"
     },
     "ref_read": {
-      "$value": "#b5bed6"
+      "$value": "#cad7fa"
     },
     "ref_write": {
-      "$value": "#cdb6c8"
+      "$value": "#f9d6f0"
     },
     "search": {
-      "$value": "#b7a88b"
+      "$value": "#f9eac5"
     },
     "brace": {
-      "$value": "#9faed7"
+      "$value": "#baccfa"
     },
     "brace_bad": {
-      "$value": "#c99ea9"
+      "$value": "#f9c4cf"
     }
   },
   "diff": {
     "$type": "color",
     "$description": "Diff backgrounds: whole lines, changed words, and dimmed (unfocused) lines.",
     "added": {
-      "$value": "#aae3bd"
+      "$value": "#d5f9e3"
     },
     "removed": {
-      "$value": "#e2afb8"
+      "$value": "#f8d8e0"
     },
     "modified": {
-      "$value": "#a1b4e3"
+      "$value": "#cfdafa"
     },
     "text": {
-      "$value": "#8ea6e6"
+      "$value": "#abc1fa"
     },
     "conflict": {
-      "$value": "#baac92"
+      "$value": "#f9eed4"
     },
     "added_word": {
-      "$value": "#8bedab"
+      "$value": "#b6face"
     },
     "removed_word": {
-      "$value": "#ea94a4"
+      "$value": "#fab7c4"
     },
     "added_dim": {
-      "$value": "#c3dccb"
+      "$value": "#e8f8ef"
     },
     "removed_dim": {
-      "$value": "#dbc6c9"
+      "$value": "#f8e8ec"
     }
   },
   "status": {
@@ -310,7 +310,7 @@
       "$value": "{accent.green}"
     },
     "modified": {
-      "$value": "{accent.blue}"
+      "$value": "{accent.blue_bright}"
     },
     "deleted": {
       "$value": "{accent.red}"
@@ -323,42 +323,42 @@
     "$type": "color",
     "$description": "Blame annotation backgrounds, newest first.",
     "annotation_1": {
-      "$value": "#a8b4d6"
+      "$value": "#c4d3fa"
     },
     "annotation_2": {
-      "$value": "#b5bed6"
+      "$value": "#d2ddfa"
     },
     "annotation_3": {
-      "$value": "#c0c6d6"
+      "$value": "#dee5f9"
     },
     "annotation_4": {
-      "$value": "#c7cbd6"
+      "$value": "#e6ebf9"
     },
     "annotation_5": {
-      "$value": "#cdcfd6"
+      "$value": "#edf0f9"
     }
   },
   "diagnostic": {
     "$type": "color",
     "$description": "Backgrounds behind inline diagnostics.",
     "error": {
-      "$value": "#dcc4c8"
+      "$value": "#f8eaee"
     },
     "warning": {
-      "$value": "#dbd2bd"
+      "$value": "#f8f3e9"
     },
     "info": {
-      "$value": "#c8d0e2"
+      "$value": "#dbe4f9"
     },
     "hint": {
-      "$value": "#c4d8db"
+      "$value": "#e5f3fa"
     }
   },
   "ui": {
     "$type": "color",
     "$description": "App chrome: IntelliJ, VS Code, Claude Code, Obsidian.",
     "frame": {
-      "$value": "#cfcfcf",
+      "$value": "#efeff2",
       "$description": "Window frame around the content panels (title bar, toolbar, status bar, tool window stripes), darker than the content as in Rex."
     },
     "outline": {
@@ -381,13 +381,13 @@
       "$value": "{accent.blue_bright}"
     },
     "selection": {
-      "$value": "#383838"
+      "$value": "#a7bffa"
     },
     "selection_inactive": {
-      "$value": "#c4c4c4"
+      "$value": "#e2e3e8"
     },
     "selection_fg": {
-      "$value": "#f4f4f4"
+      "$value": "{base.fg}"
     },
     "success": {
       "$value": "{accent.green}"
@@ -399,7 +399,7 @@
       "$value": "{accent.yellow}"
     },
     "warning_shimmer": {
-      "$value": "#a3700f"
+      "$value": "#b48906"
     },
     "info": {
       "$value": "{accent.cyan}"
@@ -411,46 +411,46 @@
       "$value": "{accent.magenta_bright}"
     },
     "special_shimmer": {
-      "$value": "#c2409f"
+      "$value": "#ee4fc3"
     },
     "shell": {
-      "$value": "{accent.red}"
+      "$value": "{accent.red_bright}"
     },
     "search_match": {
       "$value": "{accent.yellow}"
     },
     "prompt_border": {
-      "$value": "#a6a6a6"
+      "$value": "{base.subtle}"
     },
     "border_shimmer": {
-      "$value": "#7a7a7a"
+      "$value": "{base.comment}"
     },
     "muted_shimmer": {
-      "$value": "#7a7a7a"
+      "$value": "{base.comment}"
     },
     "meter_empty": {
-      "$value": "#b4b4b4"
+      "$value": "{base.border}"
     },
     "tint_red": {
-      "$value": "#dac8cc"
+      "$value": "#f8e9ee"
     },
     "tint_magenta": {
-      "$value": "#d1c4ce"
+      "$value": "#f8ebf6"
     },
     "file_green": {
-      "$value": "#b9c7bf"
+      "$value": "#dff8e9"
     },
     "file_red": {
-      "$value": "#d0bcc1"
+      "$value": "#f8dfe5"
     },
     "file_rose": {
-      "$value": "#cfc0cb"
+      "$value": "#f3e8f2"
     },
     "file_yellow": {
-      "$value": "#d2cbb6"
+      "$value": "#f8f2e6"
     },
     "file_blue": {
-      "$value": "#b9c0d6"
+      "$value": "#d6e0f9"
     },
     "transparent": {
       "$value": "#00000000"

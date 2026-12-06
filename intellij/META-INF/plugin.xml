@@ -3,13 +3,13 @@
   <name>Hot Neon Islands</name>
   <version>2.0.0</version>
   <vendor url="https://github.com/ChrisMakrutzki/hot-neon">Christian Makrutzki</vendor>
-  <description><![CDATA[Hot Neon for the Islands UI: warm neon accents (hot red, pure green, gold, hot magenta) with cobalt as the accent. Includes Hot Neon Islands (true black), Hot Neon Islands Soft (soft near-black, neutral cool greys) and Hot Neon Islands Paper (light), each with a matching editor color scheme.]]></description>
+  <description><![CDATA[Hot Neon for the Islands UI: warm neon accents (hot red, pure green, gold, hot magenta) with cobalt as the accent. Includes Hot Neon Islands (true black), Hot Neon Islands Soft (soft near-black, neutral cool greys) and Hot Neon Islands Light (near-white, cool greys), each with a matching editor color scheme.]]></description>
   <change-notes><![CDATA[2.0.0: generated from one palette per variant. Comments and all syntax colours reach WCAG AA (4.5:1). Soft has neutral greys throughout. The window frame is darker than the content panels. The Monokai variant is gone.]]></change-notes>
   <idea-version since-build="253"/>
   <depends>com.intellij.modules.platform</depends>
   <extensions defaultExtensionNs="com.intellij">
     <themeProvider id="io.github.chrismakrutzki.hotneon.hotneon" path="/themes/HotNeon.theme.json"/>
     <themeProvider id="io.github.chrismakrutzki.hotneon.soft" path="/themes/HotNeonSoft.theme.json"/>
-    <themeProvider id="io.github.chrismakrutzki.hotneon.paper" path="/themes/HotNeonPaper.theme.json"/>
+    <themeProvider id="io.github.chrismakrutzki.hotneon.light" path="/themes/HotNeonLight.theme.json"/>
   </extensions>
 </idea-plugin>

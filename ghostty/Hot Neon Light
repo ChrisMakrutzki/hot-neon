@@ -1,0 +1,23 @@
+# Hot Neon Light. Generated from palette/hot-neon-light.json by build.mjs.
+palette = 0=#1b1c20
+palette = 1=#d2164a
+palette = 2=#057c38
+palette = 3=#876606
+palette = 4=#255ef1
+palette = 5=#c31c9c
+palette = 6=#027592
+palette = 7=#66676f
+palette = 8=#55565e
+palette = 9=#b5043c
+palette = 10=#03682e
+palette = 11=#725604
+palette = 12=#154adc
+palette = 13=#a90286
+palette = 14=#05627b
+palette = 15=#3b3c43
+background = #f7f7f9
+foreground = #1b1c20
+cursor-color = #057c38
+cursor-text = #ffffff
+selection-background = #b6c9fa
+selection-foreground = #1b1c20

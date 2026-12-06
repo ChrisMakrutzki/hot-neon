@@ -1,56 +1,56 @@
--- Hot Neon Paper. Generated from palette/hot-neon-paper.json by build.mjs; edit the palette or templates/nvim/colors.lua instead.
+-- Hot Neon Light. Generated from palette/hot-neon-light.json by build.mjs; edit the palette or templates/nvim/colors.lua instead.
 -- Syntax follows the IntelliJ scheme, so code reads the same in both editors.
 vim.cmd("hi clear")
 if vim.fn.exists("syntax_on") == 1 then vim.cmd("syntax reset") end
 vim.o.background = "light"
 vim.o.termguicolors = true
-vim.g.colors_name = "hot-neon-paper"
+vim.g.colors_name = "hot-neon-light"
 
 local c = {
-  bg = "#d6d6d6",
-  bg_dark = "#cfcfcf", -- sidebars
-  bg_line = "#d0d0d0", -- cursor line
-  bg_float = "#dedede", -- popups, docs, completion
-  bg_hl = "#c2c2c2", -- hovered/selected items in lists
-  bg_inlay = "#cccccc",
-  border = "#b0b0b0", -- indent guides, separators
-  subtle = "#8a8a8a", -- line numbers, unused code
-  inactive = "#4a4a4a",
-  comment = "#57575d",
-  fg = "#2b2b2b",
-  white = "#3f3f46",
+  bg = "#f7f7f9",
+  bg_dark = "#efeff2", -- sidebars
+  bg_line = "#efeff2", -- cursor line
+  bg_float = "#ffffff", -- popups, docs, completion
+  bg_hl = "#dedfe5", -- hovered/selected items in lists
+  bg_inlay = "#ebebef",
+  border = "#d4d5dc", -- indent guides, separators
+  subtle = "#9c9da5", -- line numbers, unused code
+  inactive = "#4b4c53",
+  comment = "#66676f",
+  fg = "#1b1c20",
+  white = "#3b3c43",
 
-  red = "#ab1a40",
-  red2 = "#ab1a40",
-  green = "#066733",
-  green2 = "#055c2d",
-  yellow = "#7b5100",
-  yellow2 = "#7b5100",
-  blue = "#1e4ccf",
-  blue2 = "#1e4ccf",
-  magenta = "#9c2284",
-  magenta2 = "#851b70",
-  cyan = "#06617b",
-  cyan2 = "#055670",
-  purple = "#6b33c9",
-  orange = "#a3460a",
-  ignored = "#8f3479",
+  red = "#d2164a",
+  red2 = "#b5043c",
+  green = "#057c38",
+  green2 = "#03682e",
+  yellow = "#876606",
+  yellow2 = "#725604",
+  blue = "#255ef1",
+  blue2 = "#154adc",
+  magenta = "#c31c9c",
+  magenta2 = "#a90286",
+  cyan = "#027592",
+  cyan2 = "#05627b",
+  purple = "#844dcd",
+  orange = "#a95402",
+  ignored = "#a84694",
 
-  selection = "#b9c8ef",
-  ref_read = "#b5bed6",
-  ref_write = "#cdb6c8",
-  search = "#b7a88b",
-  brace = "#9faed7",
-  diff_add = "#aae3bd",
-  diff_del = "#e2afb8",
-  diff_mod = "#a1b4e3",
-  diff_text = "#8ea6e6",
-  diag_err_bg = "#dcc4c8",
-  diag_warn_bg = "#dbd2bd",
-  diag_info_bg = "#c8d0e2",
-  diff_add_word = "#8bedab",
-  diff_del_word = "#ea94a4",
-  diag_hint_bg = "#c4d8db",
+  selection = "#b6c9fa",
+  ref_read = "#cad7fa",
+  ref_write = "#f9d6f0",
+  search = "#f9eac5",
+  brace = "#baccfa",
+  diff_add = "#d5f9e3",
+  diff_del = "#f8d8e0",
+  diff_mod = "#cfdafa",
+  diff_text = "#abc1fa",
+  diag_err_bg = "#f8eaee",
+  diag_warn_bg = "#f8f3e9",
+  diag_info_bg = "#dbe4f9",
+  diff_add_word = "#b6face",
+  diff_del_word = "#fab7c4",
+  diag_hint_bg = "#e5f3fa",
 }
 
 local hl = {
@@ -458,10 +458,10 @@ end
 
 -- :terminal and lazygit inside nvim use the terminal colours
 local term = {
-  "#1a1a1a", "#ab1a40", "#066733", "#7b5100",
-  "#1e4ccf", "#9c2284", "#06617b", "#6a6a70",
-  "#555555", "#951238", "#055c2d", "#5f3f00",
-  "#1638b0", "#851b70", "#055670", "#3f3f46",
+  "#1b1c20", "#d2164a", "#057c38", "#876606",
+  "#255ef1", "#c31c9c", "#027592", "#66676f",
+  "#55565e", "#b5043c", "#03682e", "#725604",
+  "#154adc", "#a90286", "#05627b", "#3b3c43",
 }
 for i, color in ipairs(term) do
   vim.g["terminal_color_" .. (i - 1)] = color

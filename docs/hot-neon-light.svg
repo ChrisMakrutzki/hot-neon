@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="808" height="310" viewBox="0 0 808 310" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+  <rect width="808" height="310" rx="12" fill="#f7f7f9"/>
+  <text x="24" y="38" font-size="15" font-weight="bold" fill="#1b1c20">Hot Neon Light</text>
+  <rect x="24" y="52" width="88" height="52" rx="6" fill="#f7f7f9" stroke="#d4d5dc"/>
+  <text x="24" y="117" font-size="11" fill="#4b4c53">#f7f7f9</text>
+  <rect x="120" y="52" width="88" height="52" rx="6" fill="#efeff2" stroke="#d4d5dc"/>
+  <text x="120" y="117" font-size="11" fill="#4b4c53">#efeff2</text>
+  <rect x="216" y="52" width="88" height="52" rx="6" fill="#ffffff" stroke="#d4d5dc"/>
+  <text x="216" y="117" font-size="11" fill="#4b4c53">#ffffff</text>
+  <rect x="312" y="52" width="88" height="52" rx="6" fill="#d4d5dc" stroke="#d4d5dc"/>
+  <text x="312" y="117" font-size="11" fill="#4b4c53">#d4d5dc</text>
+  <rect x="408" y="52" width="88" height="52" rx="6" fill="#9c9da5" stroke="#d4d5dc"/>
+  <text x="408" y="117" font-size="11" fill="#4b4c53">#9c9da5</text>
+  <rect x="504" y="52" width="88" height="52" rx="6" fill="#66676f" stroke="#d4d5dc"/>
+  <text x="504" y="117" font-size="11" fill="#4b4c53">#66676f</text>
+  <rect x="600" y="52" width="88" height="52" rx="6" fill="#4b4c53" stroke="#d4d5dc"/>
+  <text x="600" y="117" font-size="11" fill="#4b4c53">#4b4c53</text>
+  <rect x="696" y="52" width="88" height="52" rx="6" fill="#1b1c20" stroke="#d4d5dc"/>
+  <text x="696" y="117" font-size="11" fill="#4b4c53">#1b1c20</text>
+  <rect x="24" y="130" width="88" height="52" rx="6" fill="#d2164a" stroke="#d4d5dc"/>
+  <text x="24" y="195" font-size="11" fill="#4b4c53">#d2164a</text>
+  <rect x="120" y="130" width="88" height="52" rx="6" fill="#a95402" stroke="#d4d5dc"/>
+  <text x="120" y="195" font-size="11" fill="#4b4c53">#a95402</text>
+  <rect x="216" y="130" width="88" height="52" rx="6" fill="#876606" stroke="#d4d5dc"/>
+  <text x="216" y="195" font-size="11" fill="#4b4c53">#876606</text>
+  <rect x="312" y="130" width="88" height="52" rx="6" fill="#057c38" stroke="#d4d5dc"/>
+  <text x="312" y="195" font-size="11" fill="#4b4c53">#057c38</text>
+  <rect x="408" y="130" width="88" height="52" rx="6" fill="#027592" stroke="#d4d5dc"/>
+  <text x="408" y="195" font-size="11" fill="#4b4c53">#027592</text>
+  <rect x="504" y="130" width="88" height="52" rx="6" fill="#255ef1" stroke="#d4d5dc"/>
+  <text x="504" y="195" font-size="11" fill="#4b4c53">#255ef1</text>
+  <rect x="600" y="130" width="88" height="52" rx="6" fill="#154adc" stroke="#d4d5dc"/>
+  <text x="600" y="195" font-size="11" fill="#4b4c53">#154adc</text>
+  <rect x="696" y="130" width="88" height="52" rx="6" fill="#c31c9c" stroke="#d4d5dc"/>
+  <text x="696" y="195" font-size="11" fill="#4b4c53">#c31c9c</text>
+  <rect x="24" y="208" width="88" height="52" rx="6" fill="#b5043c" stroke="#d4d5dc"/>
+  <text x="24" y="273" font-size="11" fill="#4b4c53">#b5043c</text>
+  <rect x="120" y="208" width="88" height="52" rx="6" fill="#a84694" stroke="#d4d5dc"/>
+  <text x="120" y="273" font-size="11" fill="#4b4c53">#a84694</text>
+  <rect x="216" y="208" width="88" height="52" rx="6" fill="#725604" stroke="#d4d5dc"/>
+  <text x="216" y="273" font-size="11" fill="#4b4c53">#725604</text>
+  <rect x="312" y="208" width="88" height="52" rx="6" fill="#03682e" stroke="#d4d5dc"/>
+  <text x="312" y="273" font-size="11" fill="#4b4c53">#03682e</text>
+  <rect x="408" y="208" width="88" height="52" rx="6" fill="#05627b" stroke="#d4d5dc"/>
+  <text x="408" y="273" font-size="11" fill="#4b4c53">#05627b</text>
+  <rect x="504" y="208" width="88" height="52" rx="6" fill="#844dcd" stroke="#d4d5dc"/>
+  <text x="504" y="273" font-size="11" fill="#4b4c53">#844dcd</text>
+  <rect x="600" y="208" width="88" height="52" rx="6" fill="#b53c86" stroke="#d4d5dc"/>
+  <text x="600" y="273" font-size="11" fill="#4b4c53">#b53c86</text>
+  <rect x="696" y="208" width="88" height="52" rx="6" fill="#a90286" stroke="#d4d5dc"/>
+  <text x="696" y="273" font-size="11" fill="#4b4c53">#a90286</text>
+</svg>
